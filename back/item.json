@@ -1,0 +1,24 @@
+{
+  "PK": { "S": "CLIENT#clientNikh" },
+  "SK": { "S": "ENTITLEMENT" },
+  "clientId": { "S": "clientNikh" },
+  "tabs": {
+    "M": {
+      "SideLetters": {
+        "M": {
+          "columns": {
+            "L": [
+              { "S": "col1" },
+              { "S": "col2" }
+            ]
+          },
+          "filters": {
+            "M": {
+              "status": { "S": "active" }
+            }
+          }
+        }
+      }
+    }
+  }
+}

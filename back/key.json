@@ -1,0 +1,4 @@
+{
+  "PK": { "S": "CLIENT#clientNikh" },
+  "SK": { "S": "ENTITLEMENT" }
+}
